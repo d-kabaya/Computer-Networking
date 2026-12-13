@@ -60,5 +60,6 @@ Explanations are based on the course lecture slides ("2025-1 Basics", "2023-2 In
 | [ARQ_Ethernet_Broadcast_Worked_Solutions.pdf](resources/ARQ_Ethernet_Broadcast_Worked_Solutions.pdf) | Problem Set ARQ, Ethernet and Broadcast: Go-back-N, HDLC S-frames, contention, minimum Ethernet frame, CRC check, slotted collisions |
 | [Routing_Solutions.pdf](resources/Routing_Solutions.pdf) | Problem Set Routing: topologies, bridges and FDBs, OSI layers, least-cost, distance-vector vs link-state, table updates |
 | [Dijkstra_Practice.pdf](resources/Dijkstra_Practice.pdf) | Two link-state networks to run Dijkstra on, with step tables, trees and routing tables in the answer key |
+| [Distance_Vector_Practice.pdf](resources/Distance_Vector_Practice.pdf) | Three distance-vector table updates, including two updates in a row, with a row-by-row answer key |
 | [Data_Link_Practice_Set.pdf](resources/Data_Link_Practice_Set.pdf) | 32 new data link and errors questions (frame errors, parity, Hamming, CRC, bit stuffing, Stop-and-Wait) with an answer key |
 | [Full_Practice_Test.pdf](resources/Full_Practice_Test.pdf) | 43 hard calculation questions across every topic, from delays to Stop-and-Wait, with an answer key |
