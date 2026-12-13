@@ -62,5 +62,6 @@ Explanations are based on the course lecture slides ("2025-1 Basics", "2023-2 In
 | [Dijkstra_Practice.pdf](resources/Dijkstra_Practice.pdf) | Two link-state networks to run Dijkstra on, with step tables, trees and routing tables in the answer key |
 | [Distance_Vector_Practice.pdf](resources/Distance_Vector_Practice.pdf) | Three distance-vector table updates, including two updates in a row, with a row-by-row answer key |
 | [Link_State_Practice.pdf](resources/Link_State_Practice.pdf) | Three link-state questions: link-state packets, Dijkstra from a diagram and from a database only, and a link failure |
+| [Star_and_Mesh_Topologies.pdf](resources/Star_and_Mesh_Topologies.pdf) | Star and mesh topologies with diagrams: message paths, failures, link counts, hops and a comparison with ring |
 | [Data_Link_Practice_Set.pdf](resources/Data_Link_Practice_Set.pdf) | 32 new data link and errors questions (frame errors, parity, Hamming, CRC, bit stuffing, Stop-and-Wait) with an answer key |
 | [Full_Practice_Test.pdf](resources/Full_Practice_Test.pdf) | 43 hard calculation questions across every topic, from delays to Stop-and-Wait, with an answer key |
