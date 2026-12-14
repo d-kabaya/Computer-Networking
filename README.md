@@ -52,6 +52,7 @@ Explanations are based on the course lecture slides ("2025-1 Basics", "2023-2 In
 | [Networking_Cheat_Sheet.pdf](resources/Networking_Cheat_Sheet.pdf) | 6-page cheat sheet: formulas and definitions for Basics and Internet (pages 1–2), Data Link (3–4), and ARQ, LANs and routing (5–6) |
 | [Network_Basics_Questions.pdf](resources/Network_Basics_Questions.pdf) | 24 exam-style questions, one of every Network Basics calculation type, with an answer key |
 | [Internet_Questions.pdf](resources/Internet_Questions.pdf) | 21 exam-style questions, one of every Internet (addressing and subnetting) type, with an answer key |
+| [Physical_DataLink_Questions.pdf](resources/Physical_DataLink_Questions.pdf) | 29 exam-style questions, one of every Physical and Data Link (errors) type, with an answer key |
 | [Networking_Practice_Set.pdf](resources/Networking_Practice_Set.pdf) | 18 mixed practice questions with an answer key |
 | [IP_Addressing_Practice.pdf](resources/IP_Addressing_Practice.pdf) | 25 addressing and subnetting questions with an answer key |
 | [Hops_and_Pipelining.pdf](resources/Hops_and_Pipelining.pdf) | Store-and-forward and pipelining, with diagrams |
